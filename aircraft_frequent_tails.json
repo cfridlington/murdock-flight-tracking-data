@@ -1,8 +1,7 @@
 [
   {
-    "flights" : {
-      "N38549  " : 610
-    },
+    "hex" : "a470e3",
+    "lastSeen" : 1794346620.7,
     "timesSeen" : [
       1740576784,
       1740580402.3,
@@ -1088,15 +1087,17 @@
       1794226670.8000002,
       1794230271.3,
       1794237040.3,
-      1794240664.9
+      1794240664.9,
+      1794341678.2,
+      1794345287.1
     ],
-    "lastSeen" : 1794241430.1,
-    "hex" : "a470e3"
+    "flights" : {
+      "N38549  " : 611
+    }
   },
   {
-    "flights" : {
-      "N405SB  " : 407
-    },
+    "hex" : "a4c0c6",
+    "lastSeen" : 1794334895.1,
     "timesSeen" : [
       1740504236.6,
       1740510052,
@@ -1811,15 +1812,27 @@
       1794241870.1,
       1794245482.7,
       1794249082.9,
-      1794252686
+      1794252686,
+      1794329907.5,
+      1794333559.3
     ],
-    "lastSeen" : 1794252926.3,
-    "hex" : "a4c0c6"
+    "flights" : {
+      "N405SB  " : 407
+    }
   },
   {
-    "flights" : {
-      "N208JW  " : 309
+    "properties" : {
+      "registered_owner" : "Maxim Aviation LLC",
+      "registration" : "N208JW",
+      "manufacturer" : "Cessna",
+      "registered_owner_country_iso_name" : "US",
+      "registered_owner_country_name" : "United States",
+      "registered_owner_operator_flag_code" : "C208",
+      "icao_type" : "C208",
+      "type" : "208"
     },
+    "hex" : "a1b098",
+    "lastSeen" : 1788735930.1000001,
     "timesSeen" : [
       1745517985,
       1745592497.6,
@@ -2409,23 +2422,23 @@
       1788728799.7,
       1788732971.6
     ],
-    "properties" : {
-      "registered_owner_country_name" : "United States",
-      "type" : "208",
-      "registration" : "N208JW",
-      "registered_owner" : "Maxim Aviation LLC",
-      "registered_owner_operator_flag_code" : "C208",
-      "manufacturer" : "Cessna",
-      "registered_owner_country_iso_name" : "US",
-      "icao_type" : "C208"
-    },
-    "lastSeen" : 1788735930.1000001,
-    "hex" : "a1b098"
+    "flights" : {
+      "N208JW  " : 309
+    }
   },
   {
-    "flights" : {
-      "N626NJ  " : 314
+    "properties" : {
+      "registered_owner" : "Blue Sky Aviation LLC",
+      "registration" : "N626NJ",
+      "manufacturer" : "Piper",
+      "registered_owner_country_iso_name" : "US",
+      "registered_owner_country_name" : "United States",
+      "registered_owner_operator_flag_code" : "BE20",
+      "icao_type" : "P28A",
+      "type" : "PA-28-151"
     },
+    "hex" : "a82dbc",
+    "lastSeen" : 1794344410,
     "timesSeen" : [
       1741022120.7,
       1741028594.1000001,
@@ -3007,25 +3020,17 @@
       1793645969.5,
       1793649712.6000001,
       1794246191.5,
-      1794249795.4
+      1794249795.4,
+      1794336160.5,
+      1794343086.9
     ],
-    "properties" : {
-      "registered_owner_country_name" : "United States",
-      "type" : "PA-28-151",
-      "registration" : "N626NJ",
-      "registered_owner" : "Blue Sky Aviation LLC",
-      "registered_owner_operator_flag_code" : "BE20",
-      "manufacturer" : "Piper",
-      "registered_owner_country_iso_name" : "US",
-      "icao_type" : "P28A"
-    },
-    "lastSeen" : 1794252597,
-    "hex" : "a82dbc"
+    "flights" : {
+      "N626NJ  " : 315
+    }
   },
   {
-    "flights" : {
-      "N97055  " : 242
-    },
+    "hex" : "ad86ca",
+    "lastSeen" : 1770313785.1000001,
     "timesSeen" : [
       1740601807.1000001,
       1740606957.8,
@@ -3516,13 +3521,13 @@
       1770142757.8,
       1770310833.7
     ],
-    "lastSeen" : 1770313785.1000001,
-    "hex" : "ad86ca"
+    "flights" : {
+      "N97055  " : 242
+    }
   },
   {
-    "flights" : {
-      "N473CS  " : 227
-    },
+    "hex" : "a5cc82",
+    "lastSeen" : 1794350904.5,
     "timesSeen" : [
       1740576634.8,
       1740582791.8,
@@ -3961,15 +3966,26 @@
       1793731605.4,
       1793807067.9,
       1793817760.8,
-      1793821494.7
+      1793821494.7,
+      1794347593.1
     ],
-    "lastSeen" : 1793821795,
-    "hex" : "a5cc82"
+    "flights" : {
+      "N473CS  " : 228
+    }
   },
   {
-    "flights" : {
-      "N87RM   " : 128
+    "properties" : {
+      "registered_owner" : "Kevin McCole",
+      "registration" : "N87RM",
+      "registered_owner_country_iso_name" : "US",
+      "manufacturer" : "Cessna",
+      "registered_owner_country_name" : "United States",
+      "registered_owner_operator_flag_code" : "C208",
+      "type" : "208 B",
+      "icao_type" : "C208"
     },
+    "hex" : "abf580",
+    "lastSeen" : 1793566794,
     "timesSeen" : [
       1755702113.3,
       1755783767,
@@ -4398,23 +4414,13 @@
       1793561288.2,
       1793564889.1
     ],
-    "properties" : {
-      "registered_owner_country_name" : "United States",
-      "registration" : "N87RM",
-      "type" : "208 B",
-      "registered_owner" : "Kevin McCole",
-      "registered_owner_operator_flag_code" : "C208",
-      "manufacturer" : "Cessna",
-      "icao_type" : "C208",
-      "registered_owner_country_iso_name" : "US"
-    },
-    "lastSeen" : 1793566794,
-    "hex" : "abf580"
+    "flights" : {
+      "N87RM   " : 128
+    }
   },
   {
-    "flights" : {
-      "N40812  " : 199
-    },
+    "hex" : "a4ccef",
+    "lastSeen" : 1794330096.8999999,
     "timesSeen" : [
       1740598348.8,
       1740602736.2,
@@ -4825,15 +4831,16 @@
       1793817760.6,
       1793821373.5,
       1794237240.7,
-      1794242526.8999999
+      1794242526.8999999,
+      1794326868
     ],
-    "lastSeen" : 1794244134.8999999,
-    "hex" : "a4ccef"
+    "flights" : {
+      "N40812  " : 199
+    }
   },
   {
-    "flights" : {
-      "N858CP  " : 214
-    },
+    "hex" : "abc550",
+    "lastSeen" : 1794347818.6,
     "timesSeen" : [
       1780500001.8000002,
       1780513303.6,
@@ -5198,15 +5205,20 @@
       1793825091.4,
       1793828753.6999998,
       1794244269.7,
-      1794247927.6999998
+      1794247927.6999998,
+      1794323775.8,
+      1794335517.6999998,
+      1794339544.4,
+      1794344200.1,
+      1794347818.6
     ],
-    "lastSeen" : 1794248288.1,
-    "hex" : "abc550"
+    "flights" : {
+      "N858CP  " : 217
+    }
   },
   {
-    "flights" : {
-      "N7140J  " : 200
-    },
+    "hex" : "a98d4a",
+    "lastSeen" : 1794345809.8999999,
     "timesSeen" : [
       1754378509.8,
       1754398879.8,
@@ -5527,9 +5539,15 @@
       1793826531.1000001,
       1793980254.1,
       1794240694.6,
-      1794246131.3
+      1794246131.3,
+      1794328009.1000001,
+      1794331613.3,
+      1794335970.2,
+      1794339571.5,
+      1794345069.7
     ],
-    "lastSeen" : 1794247298.1,
-    "hex" : "a98d4a"
+    "flights" : {
+      "N7140J  " : 203
+    }
   }
 ]
